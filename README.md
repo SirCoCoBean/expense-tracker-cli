@@ -2,20 +2,15 @@
 
 A command-line Python application for tracking personal expenses.
 
-## Current Features
-
-- Project setup
-- Virtual environment
-- Basic CLI entry point
-
-## Planned Features
+## Features
 
 - Add expenses
 - List expenses
-- Delete expenses
 - Search expenses by category
+- Delete expenses
 - Calculate total spending
-- Save expense data to JSON
+- Persistent JSON storage
+- Input validation
 
 ## Tech Stack
 
@@ -24,19 +19,9 @@ A command-line Python application for tracking personal expenses.
 - Ruff
 - Black
 
-## How to Run
+## Development Setup
 
-```bash
-python src/expense_tracker/main.py
-
-
-Save it.
-
----
-
-## Then create a placeholder test file
-
-Since Git does not track empty folders, create this:
+Create a virtual environment:
 
 ```powershell
-New-Item -ItemType File -Path tests\.gitkeep
+py -m venv .venv

@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 .env
 data/expenses.json
+build/
+dist/
+*.egg-info/
